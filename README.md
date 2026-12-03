@@ -126,6 +126,6 @@ Grouped and aggregated analyses with visualisations for the booking platform mix
 **Kaushik**
 Data Analyst
 
-🔗 [LinkedIn](https://www.linkedin.com/in/kaushikchakraborty-/) · 💻 [GitHub](https://github.com/chakrabortykaushik92)
+🔗 [LinkedIn Video](https://www.linkedin.com/feed/update/urn:li:activity:7534384993872220160/) · 💻 [GitHub](https://github.com/chakrabortykaushik92)
 
 ⭐ If you found this project useful, consider giving it a star.
